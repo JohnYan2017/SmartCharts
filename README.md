@@ -1,193 +1,161 @@
-
-[Wiki](https://gitee.com/smartchart/smartchart/wikis/pages) \|
-[Community](https://www.smartchart.cn/) \|
-[Documentation](https://help.smartchart.cn/) \|
+[文档](https://help.smartchart.cn/) \|
+[在线体验](https://www.smartchart.cn/) \|
+[Gitee](https://gitee.com/smartchart/smartchart) \|
 [GitHub](https://github.com/JohnYan2017/SmartCharts) \|
-[Gitee](https://gitee.com/smartchart/smartchart)
+[Wiki](https://gitee.com/smartchart/smartchart/wikis/pages) \|
+[English](README-EN.md)
 
 <p align="center">
-	<a href="https://www.smartchart.cn"><img src="http://smartchart.cn/static/smartui/img/smartlogo.png" width="45%"></a>
+	<a href="https://www.smartchart.cn"><img src="https://help.smartchart.cn/smartviplogo.png" width="45%"></a>
 </p>
 <p align="center">
-	<strong>A NoBI Platform That Connect Data to Insight</strong>
+	<strong>AI 原生的一体化数据应用平台</strong>
+</p>
+<p align="center">
+	智能问答 · 智能体开发 · 数据可视化 · 3D 大屏 · 中国式报表 · 低代码业务应用
 </p>
 <p align="center">
 	<a href="https://www.smartchart.cn">https://www.smartchart.cn</a>
 </p>
 
 <p align="center">
-    <img src="https://img.shields.io/badge/Release-V8.0-green.svg" alt="Release">
-	<a target="_blank" href="https://www.python.org/downloads/release/python-390/">
-		<img src="https://img.shields.io/badge/Python-3.6+-green.svg" />
+	<img src="https://img.shields.io/badge/Release-V8.1-green.svg" alt="Release">
+	<a target="_blank" href="https://www.python.org/downloads/release/python-312/">
+		<img src="https://img.shields.io/badge/Python-3.9%2B-green.svg" alt="Python" />
 	</a>
-	<a href='https://gitee.com/smartchart/smartchart/members'><img src='https://gitee.com/smartchart/smartchart/badge/fork.svg?theme=dark' alt='fork'></a>
-	<a href='https://gitee.com/smartchart/smartchart/stargazers'><img src='https://gitee.com/smartchart/smartchart/badge/star.svg?theme=dark' alt='star'></a>
-	<a target="_blank" href='https://github.com/JohnYan2017/Echarts-Django'>
+	<a href="LICENCE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License"></a>
+	<a href="https://gitee.com/smartchart/smartchart/members"><img src="https://gitee.com/smartchart/smartchart/badge/fork.svg?theme=dark" alt="fork"></a>
+	<a href="https://gitee.com/smartchart/smartchart/stargazers"><img src="https://gitee.com/smartchart/smartchart/badge/star.svg?theme=dark" alt="star"></a>
+	<a target="_blank" href="https://github.com/JohnYan2017/Echarts-Django">
 		<img src="https://img.shields.io/github/stars/JohnYan2017/Echarts-Django.svg?style=social" alt="github star"/>
 	</a>
 </p>
 <p align="center">
 	<a href="https://qm.qq.com/cgi-bin/qm/qr?k=eC34KwVvEtMvfh8Zyn1RSfYlzZvuvm7i&jump_from=webapi"><img src="https://img.shields.io/badge/QQ群-476715246-orange"/></a>
-   <a target="_blank" href="https://www.smartchart.cn">
-   <img src="https://img.shields.io/badge/Author-John%20Yan-ff69b4.svg" />
- </a>
- <a target="_blank" href="https://www.smartchart.cn">
-   <img src="https://img.shields.io/badge/Copyright%20-@smartchart.cn-%23ff3f59.svg" />
- </a>
+	<a target="_blank" href="https://www.smartchart.cn"><img src="https://img.shields.io/badge/Author-John%20Yan-ff69b4.svg" /></a>
+	<a target="_blank" href="https://www.smartchart.cn"><img src="https://img.shields.io/badge/Copyright%20-@smartchart.cn-%23ff3f59.svg" /></a>
 </p>
 
--------------------------------------------------------------------------------
+---
 
-[**English Documentation**](README-EN.md)
+## 简介
 
--------------------------------------------------------------------------------
+SmartChart 是一个 AI 原生的一体化数据应用平台，基于 Python + Django 构建，集智能问答、智能体开发、数据集开发、ECharts 图形配置、布局拖拽、CRUD 业务页面与权限管理于一体。会写 SQL（或 Python）就能搭建数据大屏、仪表盘和业务系统。
 
-### 简介
+平台已在 **5000+** 企业使用，核心项目在多家上市公司稳定运行 **5 年+**。
 
-SmartChart 是一个全生态的数据应用管理平台，基于 Python + Django 构建，集数据集开发、ECharts 图形配置、布局拖拽、权限管理、AI 智能体于一体。可快速搭建数据大屏、仪表盘和业务系统。
+> 自 v8.0 起产品全面 AI 化（smartAi）：旧版顶部菜单改为「首页工作台 + 页面右下角 SC 开发面板」，数据集、图形、模板三个编辑器都内置 AI 助手。
 
-平台已在 **5000+** 企业使用，核心项目已在多家上市公司稳定运行 **5 年+**。
+## 核心能力
 
-### 产品架构
+| 领域 | 能力 |
+| :--- | :--- |
+| **AI 原生开发** | 首页智能问答，数据集 / 图形 / 模板三处 AI 助手；生成 SQL、建表语句、ECharts 配置和页面代码，先审阅再写回，可撤销 |
+| **智能体应用** | 智能体、技能、组件、接口都是一种数据集；用 `{"tool":...}` 调用技能，Python 编排串联模型、SQL、写库与外部接口；支持读图、OCR、语音转写 |
+| **数据可视化** | 基于 ECharts 的全图形支持，联动、钻取、筛选、动画与 3D 场景；仪表盘、大屏、移动端一套数据复用 |
+| **低代码业务** | 拖拽与栅格布局、可视化模板编辑器、CRUD、表单、数据填报、文件上传，内置 OA 组织架构与审批流 |
+| **数据接入与服务** | 40+ 连接器（主流关系库、ClickHouse、StarRocks、DuckDB、Hive、ES、MongoDB、Redis、MQTT 等），以及 Excel、REST、GraphQL、Python 数据集；数据集即 API |
+| **工程化** | 用户/组功能权限、行级与字段级数据权限、企微/钉钉/OAuth 单点登录、APScheduler 调度、备份与快照、Django 插件嵌入、Jupyter |
+
+模型接入不绑定厂商：OpenAI 兼容接口、阿里百炼智能体、Anthropic Claude、Ollama 本地模型都可以登记为数据源，平台统一调用。
+
+## 产品架构
 
 ```
-┌─────────────────────────────────────────────────────────┐
-│                    数据服务层                            │
-│  API接口 │ 自助取数 │ 数据订阅 │ 智能助手 │ 智慧BI        │
-├─────────────────────────────────────────────────────────┤
-│                    应用层                                │
-│     SmartChart可视化 │ SmartPip数据治理 │ 填报服务        │
-├─────────────────────────────────────────────────────────┤
-│                    平台层                                │
-│     数据流批处理 │ 数据开发管理 │ 多系统数据集成           │
-└─────────────────────────────────────────────────────────┘
+数据源 ──► 数据集 ──┬──► 图形 / 布局 / 模板 ──► 仪表盘、大屏、移动端、业务页面
+                    ├──► 智能体 / 技能 / 编排 ──► 智能问答、问数、业务办理
+                    └──► 数据服务 API ──► 外部系统、外部 AI
 ```
 
 | 模块 | 说明 |
-|------|------|
-| SmartChart | 低代码可视化分析平台 |
-| SmartPip | 数据治理能力平台 |
-| 数据服务 | API、自助取数、数据订阅、智能助手 |
+| :--- | :--- |
+| **SmartChart** | 低代码可视化与 AI 应用平台，对应本仓库的 Django 工程 `magiccube` |
+| **SCApp** | 移动端 App，基于 uni-app + Vue 3，支持 H5 / App / 微信小程序 |
+| **SmartPip** | 数据治理与管道平台，负责任务编排、数据资产与多租户 |
+| **数据服务** | API、自助取数、数据订阅、智能助手 |
 
-### 功能特色
+## 仓库结构
 
-- 数据可视化、大屏、移动报表、数据中台、WEB 应用的微代码开发平台
-- 简单、敏捷、高效、通用化、**高度可定制化**，让你的项目瞬间档次提升
-- 完全真正打通前后端，支持图形数据联动、筛选、钻取，支持几乎所有常见数据库
-- 积木式拖拽开发模式，开箱即用，安装简单，依赖少，适应各种平台
-- 支持中国式报表（类 EXCEL）开发，支持 3D 场景大屏
-- 内置 OA 组织架构与工作流引擎，支持审批流设计、并行分支、驳回/撤回/转交
-- 内置 APScheduler 调度器，支持数据集定时刷新、分布式主从模式
-- 独立管理页面，提供连接池/数据集/仪表盘/图形格式/项目分组一站式管理
-- 数据集类型扩展：智能体（agent）、技能（tool）、组件（chart）、接口（api）
-- 内存加速技术，大幅减少数据库压力，让数据快人一步
-- 真所见即所得的拖拽开发模式，且无需在画布上设计
-- 数据集即服务，采用低代码快速实现数据服务 API 开发
-- 支持仪表盘备份/恢复/快照，满足企业级版本控制与上线流程要求
-- 支持用户/组功能权限控制，支持行级别/字段级别数据权限控制
-- 支持 Django 插件方式应用，可无限扩展，打造专属个性化应用
-- 支持在 Jupyter Notebook 中进行数据开发
-- 支持集成 DeepSeek、ChatGPT、文心一言、通义、百炼智能体等大模型 AI 生成与智能体开发
-- 支持企业微信/钉钉单点登录、第三方 OAuth 登录、用户自助注册
-- 支持个性化的数据新增/导入/填报/更新、文件上传等需求
-- 没有重复学习成本，高度可定制化，注意是**高度可定制化**!!
+| 路径 | 说明 |
+| :--- | :--- |
+| `magiccube/` | Django 工程：`settings.py`、`urls.py`、`wsgi.py`，挂载 `smart_chart` 的 echart、oa、scheduler 路由 |
+| `SCApp/` | 移动端 App 源码（uni-app + Vue 3），详见 [SCApp/readme.md](SCApp/readme.md) |
+| `deploy/` | 生产部署配置：uwsgi、Nginx、systemd 服务与启动 / 停止 / 重启 / 升级脚本 |
+| `templates/`、`static/` | 页面模板与静态资源；`static/` 由 `collectstatic` 生成，不纳入版本库 |
+| `requirements.txt` | 运行依赖，核心只有 `smartchart` 包，其余依赖由包自带 |
+| `manage.py` | 启动入口，启动时会打印当前 `smartchart` 版本 |
 
-### 开发流程速览
+## 快速开始
 
-> 新建仪表盘 → 新增图形组件 → 编辑数据集（写 SQL）→ 编辑图形（配置 ECharts/HTML）→ 布局拖拽调整 → 预览/发布
+### 方式一：启动器（最快）
 
-![大数据](https://www.smartchart.cn/media/editor/微信截图_20211202163316_20211202163647765791.png)
-![CRUD](https://foruda.gitee.com/images/1728362892391930153/e7a89b1d_5500438.png)
-![smartchart](http://smartchart.cn/media/editor/smartvoice_20201224085323156045.png)
+适合个人开发者在自己的电脑上试用，脚本会自动建环境、装程序、初始化数据库。
 
-### 视频教程
+1. 打开 [下载页](https://smartchart.cn/files/)，下载对应平台的启动器（Windows `SMC启动.bat`，macOS `SMC启动.command`），放到任意目录，路径建议不含中文与空格
+2. 双击启动器，按提示设置管理员账号与密码
+3. 安装完成后自动打开浏览器，默认地址 <http://127.0.0.1:9000>
+4. 后续双击桌面「SMC启动」即可启动 / 停止 / 重启服务、查看状态、升级程序
 
-| 版本 | 链接 |
-|------|------|
-| 6.0 介绍 | [Bilibili](https://www.bilibili.com/video/BV1Md4y1h7iq) |
-| 进阶开发 | [Bilibili](https://www.bilibili.com/video/BV15S421o7kx) |
-| 7.0 CRUD | [Bilibili](https://www.bilibili.com/video/BV17rAweeETt) |
-| 7.0 CRUD 数据 | [头条](https://www.toutiao.com/video/7500047932272624163/) |
-| 7.0 AI 智能体 | [头条](https://www.toutiao.com/video/7500035210919281163/) |
-| 企业数字化方案 | [Bilibili](https://www.bilibili.com/video/BV1AY41157Y7) |
-
-> 8.0 持续发布中，关注头条 smartAi 获取最新动态
-
--------------------------------------------------------------------------------
+> macOS 若提示「无法验证开发者」，右键 → 打开，或先执行 `chmod +x SMC启动.command`。
 
 
-> 请务必先阅读 [SmartChart 入门文档](https://help.smartchart.cn/) 了解完整操作流程。
+### 方式二：本仓库部署
 
--------------------------------------------------------------------------------
+```shell
+git clone https://gitee.com/smartchart/smartchart.git smartcharts
+cd smartcharts
 
-### 设计理念
+python -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
 
-SmartChart 的设计哲学基于真实应用场景，强调**敏捷开发**、**数据驱动**和**开发者友好**。
+python manage.py makemigrations
+python manage.py migrate
+python manage.py collectstatic --noinput
+
+# 开发调试
+python manage.py runserver 0.0.0.0:8000
+```
+
+生产环境使用 `deploy/` 下的配置：`uwsgi.ini` 负责应用进程，`nginx.conf` 负责静态资源与反向代理，`start.sh` / `stop.sh` / `restart.sh` 管理启停，`upgrade.sh` 完成升级；`smartchart.service` 可注册为 systemd 服务。部署前先设置环境变量：
+
+```shell
+export SMC_HOME=/data/smartchart
+export MAGICCUBE_HOME=$SMC_HOME/_magiccube
+```
+
+### 移动端 SCApp
+
+```shell
+cd SCApp
+npm install
+npm run dev:h5        # H5 调试
+npm run build:app     # 打包 App
+npm run build:mp-weixin
+```
+
+## 开发流程速览
+
+> 新建仪表盘 → 点右下角 **SC** → 新增图形组件 → 编辑数据集（写 SQL）→ 编辑图形（配置 ECharts / HTML）→ 布局拖拽调整 → 发布上线
+
+
+> V8 持续发布中，关注头条 smartAi 获取最新动态；完整操作流程请先阅读 [SmartChart 入门文档](https://help.smartchart.cn/)。
+
+## 设计理念
 
 | 理念 | 说明 |
-|------|------|
+| :--- | :--- |
 | 敏捷数据中台 | 基于真实场景设计，支持多年大型企业应用 |
 | 低代码而非无代码 | 对技术人员友好，保留扩展自由度 |
 | 精减设计 | 隐藏低频功能，减少界面复杂度 |
 | 数据高速公路 | 不定义开发语言，只建立数据与图形的连接 |
 | 养成类体验 | 积累图形、模板，支持快速复用 |
 
--------------------------------------------------------------------------------
+## 更新日志
 
-### 产品对比
+<details>
+<summary>展开完整更新日志（2020 - 2026）</summary>
 
-#### 与传统 BI 的区别
-- 传统 BI 面向非技术人员，更注重无代码化，可视化效果受限，可定制化程度低，访问速度慢，对硬件要求高
-- SmartChart 面向技术人员，采用低代码技术，对技术人员更友好，可定制化高，可视化效果更好，访问速度快，应用范围广
-- 如果你的数据/报表开发人员主要在技术部门，SmartChart 是最优选择
-
-#### 与大屏设计器的区别
-- 大屏设计器只关注内置的边框、图形效果等前端展示，不注重数据开发
-- SmartChart 是全场景解决方案，从数据开发、可视化到版本上线管理、嵌入等工程化场景全覆盖
-
-#### 与数据中台的区别
-- SmartChart 是数据中台的一部分，如果你已有数据中台，可以用它补充数据服务与数据应用能力
-- 如果你的数据管理平台基于 Django 开发，SmartChart 可能是唯一的最佳选择
-- 如果你没有数据中台，后期可引入我们的数据中台，与 SmartChart 无缝衔接
-
-#### 与低代码平台的区别
-- 传统低代码面向非技术人员，以流程为驱动
-- SmartChart 基于开发者真实需求，开放度更高，以**数据驱动**
-
-#### 与 AI Agent 的区别
-- 常见 Agent 要么是一个 Python 库，要么是封装不够灵活的全图形界面
-- SmartChart 基于自身强大的数据连接与可视化能力，可实现低代码的 AI Agent 应用
-
--------------------------------------------------------------------------------
-
-### 部署方案
-
-| 部署方式 | 适用场景 | 说明 |
-|----------|----------|------|
-| pip install | 开发测试、个人使用 | 快速安装启动 |
-| uWSGI + Nginx | Linux 生产环境 | 推荐的生产部署方案 |
-| 离线部署 | 无网环境 | 专业版提供离线安装包 |
-
-**登录方式**：支持用户名/密码、企业微信 OAuth、钉钉 OAuth、第三方 OAuth、邮箱注册等多种方式。
-
-详细部署文档请参考 [部署指南](https://help.smartchart.cn/)。
-
--------------------------------------------------------------------------------
-
-### 联系我们与帮助
-
-你也可以加入 QQ 群进行问题讨论，如群已满可联系客服加入微信群：
-**QQ 群: 476715246  暗号: smartchart**
-
-#### 合作微信
-
-加微信请备注公司名+手机号码
-
- <a href="https://work.weixin.qq.com/kfid/kfcded01b07b7ba963b" target="_blank"><img src="https://foruda.gitee.com/images/1662372287435411063/1c7ddbe7_5500438.png" width="200px"></a>
-
--------------------------------------------------------------------------------
-
-#### Change Log
 ```shell script
 2020/12/14  静态资源本地化
 v3.9.8.2    支持所有常见数据库,支持VUE,DATAV
@@ -430,7 +398,18 @@ V8.0
 - 大量功能升级重构
 ```
 
-> 完整更新日志请参考 [官方文档](https://help.smartchart.cn/)。
+</details>
 
+> 完整更新日志与版本说明请参考 [官方文档](https://help.smartchart.cn/)。
 
+## 联系我们
 
+你也可以加入 QQ 群进行问题讨论，如群已满可联系客服加入微信群：
+
+**QQ 群：476715246　暗号：smartchart**
+
+#### 合作微信
+
+加微信请备注公司名 + 手机号码
+
+<a href="https://work.weixin.qq.com/kfid/kfcded01b07b7ba963b" target="_blank"><img src="https://foruda.gitee.com/images/1662372287435411063/1c7ddbe7_5500438.png" width="200px"></a>

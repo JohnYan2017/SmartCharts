@@ -45,6 +45,7 @@ INSTALLED_APPS = [
     'smart_chart.echart',
     'smart_chart.oa',
     'smart_chart.scheduler',
+    'smart_chart.system',
 ]
 
 # LOGS

@@ -3,6 +3,7 @@
 /.idea/
 .gitignore
 __pycache__/
+secret_key.txt
 .DS_Store
 /static/mobile/
 /templates/mobile/
